@@ -1,4 +1,4 @@
-### 1. Goto to the directory where you unzipped the file. 
+### 1. Goto to the Directory Where you Unzipped the File. 
 Start the application with either 
 
 ```javascript
