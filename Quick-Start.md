@@ -37,3 +37,19 @@ click on the "View Saved Data" tab and click on the "Refresh Data" button.
 The saved message panel on Windows                             |  The saved message panel on LINUX  
 :-------------------------------------------------------------:|:--------------------------------------------------------:
 ![](http://unison.sleonard.co.uk/images/viewSaved-WINDOWS.jpg) |  ![](http://unison.sleonard.co.uk/images/viewSaved-UNIX.jpg)
+
+### 7. Show the Social Network Data 
+Click on the "Transform Data for Pajek" tab. 
+The graph can be moved around by holding down mouse. The email address of the person is shown 
+if you hold the pointer over the node you are interested in.
+
+The Pajek preview panel on Windows                                |  The Pajek preview panel on LINUX 
+:----------------------------------------------------------------:|:-----------------------------------------------------:
+![](http://unison.sleonard.co.uk/images/pajekPreview-WINDOWS.jpg) |  ![](http://unison.sleonard.co.uk/images/pajekPreview-UNIX.jpg)
+
+### 9. Save the Pajek Network File
+Click on "Save to Pajek"
+
+Saving the network as a Pajek file on Windows                     |  Saving the network as a Pajek file on LINUX 
+:----------------------------------------------------------------:|:-----------------------------------------------------:
+![](http://unison.sleonard.co.uk/images/savePajekFile-WINDOWS.jpg)|![](http://unison.sleonard.co.uk/images/savePajekFile-UNIX.jpg)
