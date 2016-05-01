@@ -27,9 +27,11 @@ Some corporate firewalls block this port, if so, this will not work.***
 ![](http://unison.sleonard.co.uk/images/downloadExample-UNIX.jpg)
 
     2. Click on "Find Groups" to download a list of groups matching that search string.
-    3. Select a group to download by clicking on it. We have selected "soc.senior.health+fitness"
+    3. Select a group to download by clicking on it. We have selected 
+       "soc.senior.health+fitness"
     4. Click on "Download". After a short while, the messages will be downloaded. 
-       Five seconds after the last message is saved, an alert will pop up stating the download is complete.
+       Five seconds after the last message is saved, an alert will pop up stating 
+       the download is complete.
 
 ### 5. Next, view the Downloading Messages 
 click on the "View Saved Data" tab and click on the "Refresh Data" button.
