@@ -18,8 +18,8 @@ The saved message panel on Windows                              |  The saved mes
      * Stats Panels - these list the number of messages posted for a given stat. They are also used 
        for the filter.
           
-          * Countries : Lists countries ordered by number of messages. Only has meaningful values if
-            the extra fields have been downloaded.
+          * Countries : Lists countries ordered by number of messages. Only has 
+            meaningful values if the extra fields have been downloaded.
 
           * Posters : Lists the posters ordered by number of messages they have written.
 
