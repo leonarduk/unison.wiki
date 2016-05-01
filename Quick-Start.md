@@ -24,4 +24,4 @@ Some corporate firewalls block this port, if so, this will not work.***
 
     1. Enter a usenet group name into the field. You can use asterisk for a wild character. 
        In this example, we look for groups with senior in the name by typing in *senior*
-->![](http://unison.sleonard.co.uk/images/downloadExample-UNIX.jpg)<-
+   ![](http://unison.sleonard.co.uk/images/downloadExample-UNIX.jpg)
