@@ -1,5 +1,5 @@
 ### There are five menu items spread over two menu lists. 
-** The menu items have keyboard shortcuts.**
+**The menu items have keyboard shortcuts.**
 
 * File Menu
      * Refresh Data : (control-r) Reloads data from the database to show in the GUI.
