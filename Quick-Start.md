@@ -21,3 +21,7 @@ Download Screen on a Windows machine                           |  Download Scree
 ### 3. First download messages. 
 ***You will need an active internet connection and your firewall will need to allow you access to port 119. 
 Some corporate firewalls block this port, if so, this will not work.***
+
+    1. Enter a usenet group name into the field. You can use asterisk for a wild character. 
+       In this example, we look for groups with senior in the name by typing in *senior*
+->![](http://unison.sleonard.co.uk/images/downloadExample-UNIX.jpg)
