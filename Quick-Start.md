@@ -8,7 +8,9 @@ or
 ```javascript
 windows-run.bat 
 ```
-(UNIX users may need to set execute permission on the unix-run.sh file) This will bring up this screen:
+(UNIX users may need to set execute permission on the unix-run.sh file) 
+
+This will bring up this screen:
 
 Download Screen on a Windows machine                           |  Download Screen on a UNIX machine
 :-------------------------------------------------------------:|:--------------------------------------------------------:
