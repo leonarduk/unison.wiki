@@ -55,3 +55,13 @@ Click on "Save to Pajek"
 Saving the network as a Pajek file on Windows                     |  Saving the network as a Pajek file on LINUX 
 :----------------------------------------------------------------:|:-----------------------------------------------------:
 ![](http://unison.sleonard.co.uk/images/savePajekFile-WINDOWS.jpg)|![](http://unison.sleonard.co.uk/images/savePajekFile-UNIX.jpg)
+
+***11. The file can then be loaded into Pajek. Note, if you have run UNISoN on a LINUX or UNIX computer, 
+you will have to run dos2unix on the file before loading into a Windows based program, even if run 
+under the WINE emulator.***
+
+Opening the file in Pajek
+
+![](http://unison.sleonard.co.uk/images/pajek-openfile.jpg)
+
+***13. For further details on how to use the Pajek program consult its [website](http://vlado.fmf.uni-lj.si/pub/networks/pajek/)***
