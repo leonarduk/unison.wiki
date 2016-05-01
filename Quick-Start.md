@@ -15,3 +15,8 @@ This will bring up this screen:
 Download Screen on a Windows machine                           |  Download Screen on a UNIX machine
 :-------------------------------------------------------------:|:--------------------------------------------------------:
 ![](http://unison.sleonard.co.uk/images/download-WINDOWS.jpg)  |  ![](http://unison.sleonard.co.uk/images/download-UNIX.jpg)
+
+
+
+### 3. First download messages. 
+***You will need an active internet connection and your firewall will need to allow you access to port 119. Some corporate firewalls block this port, if so, this will not work.***
