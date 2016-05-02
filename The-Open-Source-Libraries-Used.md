@@ -9,8 +9,7 @@
   <tr>
     <td>log4j-1.2.9.jar</td>
     <td rowspan="7" valign="top"><br>Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at<br><br>
-
-http://www.apache.org/licenses/LICENSE-2.0<br><br>
+<a href="http://www.apache.org/licenses/LICENSE-2.0">http://www.apache.org/licenses/LICENSE-2.0<a/> <br><br>
 
 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.<br><br>
 
@@ -56,7 +55,7 @@ See the License for the specific language governing permissions and limitations 
   </tr>
 <tr>
     <td>dom4j-1.5.2.jar</td>
-    <td>Due credit should be given to the DOM4J Project - http://www.dom4j.org</td>
+    <td>Due credit should be given to the DOM4J Project - <a href="http://www.dom4j.org">http://www.dom4j.org</a></td>
   </tr>
 <tr>
     <td>hsqldb.jar</td>
