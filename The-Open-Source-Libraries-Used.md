@@ -66,7 +66,7 @@ See the License for the specific language governing permissions and limitations 
   </tr>
 <tr>
     <td>inetlib.jar</td>
-    <td rowspan="3">Gnu General Public Licence
+    <td rowspan="3" valign="top">Gnu General Public Licence
 <br><br>Unlimited use of the unmodified program.</td>
   </tr>
 <tr>
@@ -74,5 +74,13 @@ See the License for the specific language governing permissions and limitations 
   </tr>
 <tr>
     <td>gnumail-providers.jar</td>
+  </tr>
+<tr>
+    <td>asm-attrs.jar</td>
+    <td rowspan="2" valign="top">Copyright © 2000-2005 INRIA, France Telecom. All rights reserved.
+<br><br>Redistribution permitted.</td>
+  </tr>
+<tr>
+    <td>asm.jar</td>
   </tr>
 </table>
