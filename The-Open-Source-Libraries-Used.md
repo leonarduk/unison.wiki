@@ -14,3 +14,5 @@
 | jdom-b10.jar                        |<p align ="left"> Copyright © 2000-2004 Jason Hunter & Brett McLaughlin. All rights reserved.<br> <br>Redistribution permitted.
 | jung-1.7.6.jar                      |<p align ="left">Due credit should be given to the DOM4J Project <br>http://www.dom4j.org
 | dom4j-1.5.2.jar                     |<p align ="left">Copyright © 2001-2005, The HSQL Development Group All rights reserved.
+| jta.jar                             |<p align ="left">Licence to distribute software in binary form.<br><br>Due credit given to Sun Microsystems.
+ 
