@@ -37,11 +37,11 @@ See the License for the specific language governing permissions and limitations 
   </tr>
  <tr>
     <td>colt.jar</td>
-    <td>Copyright© 1999 CERN ? European Organization for Nuclear Research <br><br><br>Permission to use, copy, modify, distribute and sell this software and its documentation for any purpose is hereby granted without fee, provided that this above copyright notice appear in all copies and that both that copyright notice and this permission notice appear in supporting documentation, CERN makes no representation about the suitability of this software for any purpose. It is provided ?as is? without expressed or implied warranty.</td>
+    <td>Copyright© 1999 CERN ? European Organization for Nuclear Research <br><br><br>Permission to use, copy, modify, distribute and sell this software and its documentation for any purpose is hereby granted without fee, provided that this above copyright notice appear in all copies and that both that copyright notice and this permission notice appear in supporting documentation, CERN makes no representation about the suitability of this software for any purpose. It is provided ?as is? without expressed or implied warranty.<br><br></td>
   </tr>
 <tr>
     <td>hibernate3.jar, hibernate-tools.jar</td>
-    <td rowspan="2">GNU LESSER GENERAL PUBLIC LICENSE<br><br>Permission to copy and distribute but not change the code. <br><br>Due credit given to Hibernate.org for hibernate3.jar & hibernate-tools.jar and Sun Microsystems for swing-layout.</td>
+    <td rowspan="2">GNU LESSER GENERAL PUBLIC LICENSE<br><br>Permission to copy and distribute but not change the code. <br><br>Due credit given to Hibernate.org for hibernate3.jar & hibernate-tools.jar and Sun Microsystems for swing-layout.<br><br></td>
   </tr>
 <tr>
     <td>swing-layout-1.0.jar</td>
@@ -49,7 +49,7 @@ See the License for the specific language governing permissions and limitations 
 <tr>
     <td>jdom-b10.jar</td>
     <td>Copyright © 2003-2004, Regents of the University of California and the JUNG Project All rights reserved.
-<br><br>JUNG may be distributed freely.</td>
+<br><br>JUNG may be distributed freely.<br></td>
   </tr>
 <tr>
     <td>dom4j-1.5.2.jar</td>
@@ -78,7 +78,7 @@ See the License for the specific language governing permissions and limitations 
 <tr>
     <td>asm-attrs.jar</td>
     <td rowspan="2" valign="top">Copyright © 2000-2005 INRIA, France Telecom. All rights reserved.
-<br><br>Redistribution permitted.</td>
+<br><br>Redistribution permitted.<br></td>
   </tr>
 <tr>
     <td>asm.jar</td>
