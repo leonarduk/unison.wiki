@@ -1,5 +1,5 @@
 * [Home](https://github.com/leonarduk/unison/wiki)
-* [Download and Install]()
+* [Download and Install](https://github.com/leonarduk/unison/wiki/Download-and-Install)
 * User Guide
   * [Quick Start](https://github.com/leonarduk/unison/wiki/Quick-Start)
   * [Download Message Panel](https://github.com/leonarduk/unison/wiki/Download-Message-Panel)
