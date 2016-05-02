@@ -15,4 +15,7 @@
 | jung-1.7.6.jar                      |<p align ="left">Due credit should be given to the DOM4J Project <br>http://www.dom4j.org
 | dom4j-1.5.2.jar                     |<p align ="left">Copyright © 2001-2005, The HSQL Development Group All rights reserved.
 | jta.jar                             |<p align ="left">Licence to distribute software in binary form.<br><br>Due credit given to Sun Microsystems.
- 
+| inetlib.jar                         |<p align ="left">Gnu General Public Licence<br><br>Unlimited use of the unmodified program.
+| gnumail.jar
+| gnumail-providers.jar
+| asm-attrs.jar                      |<p align ="left">	Copyright © 2000-2005 INRIA, France Telecom. All rights reserved.<br><br>Redistribution permitted.
