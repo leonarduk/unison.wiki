@@ -10,3 +10,7 @@
 | antlr-2.7.6.jar                   | Public Domain Software. No licence needed. Due credit given to jguru.com for developing ANTLR
 |colt.jar                           |<p align ="left">Copyright© 1999 CERN ? European Organization for Nuclear Research<br> <br> <br>Permission to use, copy, modify, distribute and sell this software and its documentation for any purpose is hereby granted without fee, provided that this above copyright notice appear in all copies and that both that copyright notice and this permission notice appear in supporting documentation, CERN makes no representation about the suitability of this software for any purpose. It is provided ?as is? without expressed or implied warranty.</p>
 | hibernate3.jar, hibernate-tools.jar|<p align ="left">GNU LESSER GENERAL PUBLIC LICENSE<br><br>Permission to copy and distribute but not change the code.<br><br>Due credit given to Hibernate.org for hibernate3.jar & hibernate-tools.jar and Sun Microsystems for swing-layout.
+| swing-layout-1.0.jar                |
+| jdom-b10.jar                        |<p align ="left"> Copyright © 2000-2004 Jason Hunter & Brett McLaughlin. All rights reserved.<br> <br>Redistribution permitted.
+| jung-1.7.6.jar                      |<p align ="left">Due credit should be given to the DOM4J Project <br>http://www.dom4j.org
+| dom4j-1.5.2.jar                     |<p align ="left">Copyright © 2001-2005, The HSQL Development Group All rights reserved.
