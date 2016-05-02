@@ -31,4 +31,48 @@ See the License for the specific language governing permissions and limitations 
  <tr>
     <td>db-ojb-1.0.4.jar</td>
   </tr>
+ <tr>
+    <td>antlr-2.7.6.jar</td>
+    <td>Public Domain Software. No licence needed.<br><br>Due credit given to jguru.com for developing ANTLR</td>
+  </tr>
+ <tr>
+    <td>colt.jar</td>
+    <td>Copyright© 1999 CERN ? European Organization for Nuclear Research <br><br><br>Permission to use, copy, modify, distribute and sell this software and its documentation for any purpose is hereby granted without fee, provided that this above copyright notice appear in all copies and that both that copyright notice and this permission notice appear in supporting documentation, CERN makes no representation about the suitability of this software for any purpose. It is provided ?as is? without expressed or implied warranty.</td>
+  </tr>
+<tr>
+    <td>hibernate3.jar, hibernate-tools.jar</td>
+    <td rowspan="2">GNU LESSER GENERAL PUBLIC LICENSE<br><br>Permission to copy and distribute but not change the code. <br><br>Due credit given to Hibernate.org for hibernate3.jar & hibernate-tools.jar and Sun Microsystems for swing-layout.</td>
+  </tr>
+<tr>
+    <td>swing-layout-1.0.jar</td>
+  </tr>
+<tr>
+    <td>jdom-b10.jar</td>
+    <td>Copyright © 2003-2004, Regents of the University of California and the JUNG Project All rights reserved.
+<br><br>JUNG may be distributed freely.</td>
+  </tr>
+<tr>
+    <td>dom4j-1.5.2.jar</td>
+    <td>Due credit should be given to the DOM4J Project - http://www.dom4j.org</td>
+  </tr>
+<tr>
+    <td>hsqldb.jar</td>
+    <td>Copyright © 2001-2005, The HSQL Development Group All rights reserved.</td>
+  </tr>
+<tr>
+    <td>jta.jar</td>
+    <td>Licence to distribute software in binary form.
+<br><br>Due credit given to Sun Microsystems.</td>
+  </tr>
+<tr>
+    <td>inetlib.jar</td>
+    <td rowspan="3">Gnu General Public Licence
+<br><br>Unlimited use of the unmodified program.</td>
+  </tr>
+<tr>
+    <td>gnumail.jar</td>
+  </tr>
+<tr>
+    <td>gnumail-providers.jar</td>
+  </tr>
 </table>
