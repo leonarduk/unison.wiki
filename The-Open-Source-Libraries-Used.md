@@ -1,3 +1,6 @@
+##### Many open source libraries were used in this application. 
+
+##### Below is a summary of the licence terms. Full terms with the download. 
 <table>
   <tr>
     <th>Library Name</td>
