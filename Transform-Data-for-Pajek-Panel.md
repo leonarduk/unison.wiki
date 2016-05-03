@@ -21,7 +21,7 @@ There are three networks that can be created, one of which must be selected to c
   by holding the mouse down. The scale can be changed with the mouse scroll button. If need be, the GUI
   can be expanded to see the graph more easily.
 
-* Matrix : this shows a table representaion of the network.
+* Matrix : this shows a table representation of the network.
 
 * Pajek File Preview : this shows what the Pajek network file will look like when it is created.
 
