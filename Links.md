@@ -13,6 +13,8 @@
 
     This is the accompanying website for the SNA book 
 
+https://github.com/briatte/awesome-network-analysis/#software
+
 ![](http://unison.sleonard.co.uk/media/system/images/weblink.png)[University of California : Institute for Mathematical Behavioral Sciences](http://intersci.ss.uci.edu/wiki/index.php/SNA_software)
 
     INSTITUTE FOR MATHEMATICAL BEHAVIORAL SCIENCES
