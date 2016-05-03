@@ -1,6 +1,6 @@
 The saved message panel on Windows                              |  The saved message panel on LINUX
 :--------------------------------------------------------------:|:---------------------------------------------------------:
-![](http://unison.sleonard.co.uk/images/viewSaved-WINDOWS.jpg)  |  ![](http://unison.sleonard.co.uk/images/viewSaved-UNIX.jpg)
+![](https://github.com/leonarduk/unison/blob/master/images/viewSaved-WINDOWS.jpg)  |  ![](https://github.com/leonarduk/unison/blob/master/images/viewSaved-UNIX.jpg)
 
 ### There a number of fields on this panel:
 
