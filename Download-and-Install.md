@@ -1,4 +1,4 @@
-Run via [Java web start](http://unison.sleonard.co.uk/downloads/jnlp/launch.jnlp)
+Run via [Java web start](http://unison.sleonard.co.uk/downloads/jnlp/launch.jnlp) - you may currently get a Java Security alert
 
 OR
 
