@@ -1,6 +1,6 @@
 Download Screen on a Windows machine                           |  Download Screen on a UNIX machine
 :-------------------------------------------------------------:|:----------------------------------------------------------:
-![](http://unison.sleonard.co.uk/images/download-WINDOWS.jpg)  |  ![](http://unison.sleonard.co.uk/images/download-UNIX.jpg)
+![](https://github.com/leonarduk/unison/blob/master/images/download-WINDOWS.jpg)  |  ![](https://github.com/leonarduk/unison/blob/master/images/download-UNIX.jpg)
 
 ### There a number of fields on this panel:
 * Newsgroup : enter a string to find the newsgroup name. Asterisks can be used as a wild card, 
