@@ -1,6 +1,6 @@
 The Pajek preview panel on Windows                                 |  The Pajek preview panel on LINUX
 :-----------------------------------------------------------------:|:-----------------------------------------------------:
-![](http://unison.sleonard.co.uk/images/pajekPreview-WINDOWS.jpg)  |  ![](http://unison.sleonard.co.uk/images/pajekPreview-UNIX.jpg)
+![](https://github.com/leonarduk/unison/blob/master/images/pajekPreview-WINDOWS.jpg)  |  ![](https://github.com/leonarduk/unison/blob/master/images/pajekPreview-UNIX.jpg)
 
 _**UNISoN was created to show social networks in UseNet messages. This is done in this panel. 
 There are three networks that can be created, one of which must be selected to create the network:**_
