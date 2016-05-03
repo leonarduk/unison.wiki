@@ -14,7 +14,7 @@ This will bring up this screen:
 
 Download Screen on a Windows machine                           |  Download Screen on a UNIX machine
 :-------------------------------------------------------------:|:--------------------------------------------------------:
-![](http://unison.sleonard.co.uk/images/download-WINDOWS.jpg)  |  ![](http://unison.sleonard.co.uk/images/download-UNIX.jpg)
+![](https://github.com/leonarduk/unison/blob/master/images/download-WINDOWS.jpg)  |  ![](https://github.com/leonarduk/unison/blob/master/images/download-UNIX.jpg)
 
 
 
@@ -24,7 +24,7 @@ Some corporate firewalls block this port, if so, this will not work.***
 
     1. Enter a usenet group name into the field. You can use asterisk for a wild character. 
        In this example, we look for groups with senior in the name by typing in *senior*
-![](http://unison.sleonard.co.uk/images/downloadExample-UNIX.jpg)
+![](https://github.com/leonarduk/unison/blob/master/images/downloadExample-UNIX.jpg)
 
     2. Click on "Find Groups" to download a list of groups matching that search string.
     3. Select a group to download by clicking on it. We have selected 
@@ -38,7 +38,7 @@ click on the "View Saved Data" tab and click on the "Refresh Data" button.
 
 The saved message panel on Windows                             |  The saved message panel on LINUX  
 :-------------------------------------------------------------:|:--------------------------------------------------------:
-![](http://unison.sleonard.co.uk/images/viewSaved-WINDOWS.jpg) |  ![](http://unison.sleonard.co.uk/images/viewSaved-UNIX.jpg)
+![](https://github.com/leonarduk/unison/blob/master/images/viewSaved-WINDOWS.jpg) |  ![](https://github.com/leonarduk/unison/blob/master/images/viewSaved-UNIX.jpg)
 
 ### 7. Show the Social Network Data 
 Click on the "Transform Data for Pajek" tab. 
@@ -47,14 +47,14 @@ if you hold the pointer over the node you are interested in.
 
 The Pajek preview panel on Windows                                |  The Pajek preview panel on LINUX 
 :----------------------------------------------------------------:|:-----------------------------------------------------:
-![](http://unison.sleonard.co.uk/images/pajekPreview-WINDOWS.jpg) |  ![](http://unison.sleonard.co.uk/images/pajekPreview-UNIX.jpg)
+![](https://github.com/leonarduk/unison/blob/master/images/pajekPreview-WINDOWS.jpg) |  ![](https://github.com/leonarduk/unison/blob/master/images/pajekPreview-UNIX.jpg)
 
 ### 9. Save the Pajek Network File
 Click on "Save to Pajek"
 
 Saving the network as a Pajek file on Windows                     |  Saving the network as a Pajek file on LINUX 
 :----------------------------------------------------------------:|:-----------------------------------------------------:
-![](http://unison.sleonard.co.uk/images/savePajekFile-WINDOWS.jpg)|![](http://unison.sleonard.co.uk/images/savePajekFile-UNIX.jpg)
+![](https://github.com/leonarduk/unison/blob/master/images/savePajekFile-WINDOWS.jpg)|![](https://github.com/leonarduk/unison/blob/master/images/savePajekFile-UNIX.jpg)
 
 ***11. The file can then be loaded into Pajek. Note, if you have run UNISoN on a LINUX or UNIX computer, 
 you will have to run dos2unix on the file before loading into a Windows based program, even if run 
@@ -62,6 +62,6 @@ under the WINE emulator.***
 
 Opening the file in Pajek
 
-![](http://unison.sleonard.co.uk/images/pajek-openfile.jpg)
+![](https://github.com/leonarduk/unison/blob/master/images/pajek-openfile.jpg)
 
 ***13. For further details on how to use the Pajek program consult its [website](http://vlado.fmf.uni-lj.si/pub/networks/pajek/)***
