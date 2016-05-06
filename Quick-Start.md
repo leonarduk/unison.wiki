@@ -1,11 +1,11 @@
 ### 1. Goto to the Directory Where you Unzipped the File. 
 Start the application with either 
 
-```javascript
-linux-run.sh
+```
+unix-run.sh
 ```
 or
-```javascript
+```
 windows-run.bat 
 ```
 (UNIX users may need to set execute permission on the unix-run.sh file) 
