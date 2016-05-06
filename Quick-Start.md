@@ -2,7 +2,7 @@
 Start the application with either 
 
 ```javascript
-linux-run.sh
+unix-run.sh
 ```
 or
 ```javascript
