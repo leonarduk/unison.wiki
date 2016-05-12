@@ -10,7 +10,7 @@ Download Screen on a Windows machine                           |  Download Scree
   your own.
 
 * Find groups : Clicking on this will search for groups whose name match the string in the "Newsgroup" 
-  field. Note you might want to add the asterisk wild card, e.g *football to bring all groups ending in *football*
+  field. Note you might want to add the asterisk wild card, e.g \*football to bring all groups ending in *football*
 
 * Get Extras : clicking on this will also download the extra fields needed to give location and 
   cross-posts.
