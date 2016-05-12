@@ -4,14 +4,13 @@ Download Screen on a Windows machine                           |  Download Scree
 
 ### There a number of fields on this panel:
 * Newsgroup : enter a string to find the newsgroup name. Asterisks can be used as a wild card, 
-  representing any character. e.g. *football* will bring back the names of groups with "football" in it.
+  representing any character. e.g. \*football\* will bring back the names of groups with "football" in it.
 
 * Server : A drop down list of free NNTP servers. You can select any one of these, or enter the name of 
   your own.
 
 * Find groups : Clicking on this will search for groups whose name match the string in the "Newsgroup" 
-  field. Note you might want to add the asterisk wild card, e.g \*football to bring all groups ending in *football*
-
+  field. 
 * Get Extras : clicking on this will also download the extra fields needed to give location and 
   cross-posts.
 
