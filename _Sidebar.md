@@ -10,4 +10,6 @@
 * [Links](https://github.com/leonarduk/unison/wiki/Links)
 * [The Open Source Libraries Used](https://github.com/leonarduk/unison/wiki/The-Open-Source-Libraries-Used)
 * [System Requirements](https://github.com/leonarduk/unison/wiki/System-Requirements)
-* [Known Issues](https://github.com/leonarduk/unison/wiki/Known-Issues)
+* Known Issues
+  * [Unable to run unix run.sh](https://github.com/leonarduk/unison/wiki/Unable-to-run-unix-run.sh)
+  * [No Internet Connection](https://github.com/leonarduk/unison/wiki/No-Internet-Connection)
