@@ -9,7 +9,7 @@ chmod +x unix-run.sh
 
 ###If for any reason the program did not run after execution, do:
 ```
-do2unix unix-run.sh
+dos2unix unix-run.sh
 ```
 
 ```
