@@ -16,7 +16,7 @@ dos2unix unix-run.sh
 ./unix-run.sh
 ```
 
-###If you don't have dos2unix installed you can install it by running
+###If you are using Ubuntu and don't have dos2unix installed you can install it by running
 
 ```
 sudo apt-get install dos2unix
