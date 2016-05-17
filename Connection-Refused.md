@@ -7,7 +7,7 @@ Connection Refused Error on Windows                           |  Connection Refu
 ####To fix this issue, you need to open port 119 and allow connection
 <table>
   <tr>
-    <th colspan=2>Open port on windows </th>
+    <th colspan=2>Open port on Windows </th>
  	
   </tr>
   <tr>
@@ -51,3 +51,9 @@ Your new rule appears in the Inbound Rules list. It takes effect immediately.<br
     <td>screenshot</td>		
   </tr>
 </table>
+
+####Open port on Unix
+```
+sudo iptables -A INPUT -p tcp --dport 119 -j ACCEPT
+sudo iptables -A OUTPUT-p tcp --dport 119 -j ACCEPT
+```
