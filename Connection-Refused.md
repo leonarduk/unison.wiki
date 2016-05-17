@@ -58,4 +58,4 @@ sudo iptables -A INPUT -p tcp --dport 119 -j ACCEPT
 sudo iptables -A OUTPUT-p tcp --dport 119 -j ACCEPT
 ```
 
-####If the issue still remains you can either configure your router to port forward port 119 Or change your network connection. 
+####If the issue still remains you can either configure your router to port forward port 119 Or change your internet connection. 
