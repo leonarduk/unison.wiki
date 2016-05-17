@@ -12,5 +12,5 @@
 * [System Requirements](https://github.com/leonarduk/unison/wiki/System-Requirements)
 * Known Issues
   * [Unable to run unix run.sh](https://github.com/leonarduk/unison/wiki/Unable-to-run-unix-run.sh)
-  * [No Internet Connection](https://github.com/leonarduk/unison/wiki/No-Internet-Connection)
+  * [Connection Refused](https://github.com/leonarduk/unison/wiki/Connection-Refused)
 * [[Developer notes]]
