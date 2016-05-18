@@ -3,7 +3,7 @@
 
 [codeformatter.xml](https://github.com/leonarduk/unison/blob/master/formatters/codeformatter.xml)
 [[https://github.com/leonarduk/unison/blob/master/images/java_formatter.jpg|codeformatter.xml]]
-[[https://github.com/leonarduk/unison/blob/master/images/save-actions.jpg|save-actions]]
+[[https://github.com/leonarduk/unison/blob/master/images/save-actions.JPG|save-actions]]
 
 [codetemplates.xml](https://github.com/leonarduk/unison/blob/master/formatters/codetemplates.xml)
 [[https://github.com/leonarduk/unison/blob/master/images/templates.jpg|codetemplates.xml]]
