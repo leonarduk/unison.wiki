@@ -7,10 +7,11 @@
   * [Transform Data for Pajek Panel](https://github.com/leonarduk/unison/wiki/Transform-Data-for-Pajek-Panel)
   * [Menu Bar](https://github.com/leonarduk/unison/wiki/Menu-Bar)
 * [MSc Report Abstract](https://github.com/leonarduk/unison/wiki/MSc-Report-Abstract)
-* [Links](https://github.com/leonarduk/unison/wiki/Links)
+* [[Links]]
 * [The Open Source Libraries Used](https://github.com/leonarduk/unison/wiki/The-Open-Source-Libraries-Used)
-* [System Requirements](https://github.com/leonarduk/unison/wiki/System-Requirements)
+* [[System Requirements]]
 * Known Issues
   * [Unable to run unix run.sh](https://github.com/leonarduk/unison/wiki/Unable-to-run-unix-run.sh)
   * [Connection Refused](https://github.com/leonarduk/unison/wiki/Connection-Refused)
 * [[Developer notes]]
+  * [[Code Formatters]]
