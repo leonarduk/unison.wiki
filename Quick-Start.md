@@ -2,7 +2,7 @@
 Start the application with either 
 
 ```
-unix-run.sh
+./unix-run.sh
 ```
 or
 ```
