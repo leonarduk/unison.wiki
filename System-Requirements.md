@@ -1,4 +1,4 @@
-1. Java JRE 6 or better
+1. Java JRE 8
 
 2. Internet Access to port 119 on external servers - many corporate firewalls block this port
 
