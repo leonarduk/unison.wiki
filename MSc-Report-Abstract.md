@@ -1,4 +1,4 @@
-This is an extract from my MSc report with just the abstract page.  For a full copy of the report write up, I have added it to Scribd.com
+This is an extract from my MSc report with just the abstract page.  For a full copy of the report write up, I have added it to [Scribd.com](http://www.scribd.com/doc/100017519)
 
 ## Abstract
 
