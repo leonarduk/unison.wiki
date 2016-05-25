@@ -15,3 +15,6 @@
   * [Connection Refused](https://github.com/leonarduk/unison/wiki/Connection-Refused)
 * [[Developer notes]]
   * [[Code Formatters]]
+  * [Covering Tools You Need](https://github.com/leonarduk/unison/wiki/Covering-Tools-You-Need)
+  * [How to Compile the Code](https://github.com/leonarduk/unison/wiki/How-to-Compile-the-Code)
+  * [How to create Pull Request](https://github.com/leonarduk/unison/wiki/How-to-create-Pull-Request)
