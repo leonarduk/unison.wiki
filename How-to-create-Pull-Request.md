@@ -5,8 +5,8 @@
 
 To do this, Go to https://github.com/leonarduk/unison and at the top right-hand corner of the page you should see Fork. Click it and select your personal repo. This will make a copy of the original repo in your personal repository. 
 
-Fork Orginal Repository | Select your Personal Repository 
-:----------------------:|:------------------------------:
+Fork Orginal Repository                        | Select your Personal Repository 
+:---------------------------------------------:|:---------------------------------------------:
 ![](https://raw.githubusercontent.com/leonarduk/unison/master/images/fork.jpg)                | ![](https://raw.githubusercontent.com/leonarduk/unison/master/images/fork2.jpg)
 
 
@@ -29,8 +29,8 @@ This will send your changes to your copy of the original repository.
 
 As stated before, the copy of the original repository is now in your personal repository. Find it, select it and at the top, you should see _"New Pull Request"_ on the next page you should see _"Create pull request"_. You will also be able to review your changes and commits. 
 
-New Pull Request      | Create pull request 
-:--------------------:|:----------------------------:
+New Pull Request                               | Create pull request 
+:---------------------------------------------:|:---------------------------------------------:
 ![](https://raw.githubusercontent.com/leonarduk/unison/master/images/pull1.jpg)                | ![](https://raw.githubusercontent.com/leonarduk/unison/master/images/pull2.jpg) 
 
 **5. Fill out the form and click _"Create pull request"_.***
