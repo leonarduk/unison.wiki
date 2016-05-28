@@ -7,7 +7,7 @@ To do this, Go to https://github.com/leonarduk/unison and at the top right-hand 
 
 Fork Orginal Repository | Select your Personal Repository 
 :----------------------:|:------------------------------:
-[IMAGE]                 | [IMAGE]
+![](https://raw.githubusercontent.com/leonarduk/unison/master/images/fork.jpg)                | ![](https://raw.githubusercontent.com/leonarduk/unison/master/images/fork2.jpg)
 
 
 **2. Clone or Download the forked repo to your computer.**
@@ -31,10 +31,10 @@ As stated before, the copy of the original repository is now in your personal re
 
 New Pull Request      | Create pull request 
 :--------------------:|:----------------------------:
-[IMAGE]               | [IMAGE]
+![](https://raw.githubusercontent.com/leonarduk/unison/master/images/pull1.jpg)                | ![](https://raw.githubusercontent.com/leonarduk/unison/master/images/pull2.jpg) 
 
 **5. Fill out the form and click _"Create pull request"_.***
 
-[IMAGE]
+![](https://raw.githubusercontent.com/leonarduk/unison/master/images/pull3.jpg) 
 
 Congratulations you have created a pull request. The changes you made will be reviewed by the master owner and accepted or rejected.
