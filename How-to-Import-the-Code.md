@@ -17,7 +17,7 @@ If not, go to https://github.com/leonarduk/unison, click _"Clone or download"_ a
 
 Browse to where you cloned or downloaded and extracted the repo.
 
-![](https://raw.githubusercontent.com/leonarduk/unison/master/images/inport2.jpg) 
+![](https://raw.githubusercontent.com/leonarduk/unison/master/images/import2.jpg) 
 
 **5. After you've found and Selected the project, click Finish.***
 
