@@ -9,7 +9,7 @@ If not, go to https://github.com/leonarduk/unison, click _"Clone or download"_ a
 
 **2. Open Eclipse, Goto File and click Import. The following dialog will appear:**
 
-[IMAGE]
+![](https://raw.githubusercontent.com/leonarduk/unison/master/images/import1.jpg) 
 
 **3. Select Existing Projects into Workspace and click Next.**
 
@@ -17,10 +17,10 @@ If not, go to https://github.com/leonarduk/unison, click _"Clone or download"_ a
 
 Browse to where you cloned or downloaded and extracted the repo.
 
-[IMAGE]
+![](https://raw.githubusercontent.com/leonarduk/unison/master/images/inport2.jpg) 
 
 **5. After you've found and Selected the project, click Finish.***
 
 The project should now appear in your Project Explorer view!
 
-[IMAGE]
+![](https://raw.githubusercontent.com/leonarduk/unison/master/images/import3.jpg) 
