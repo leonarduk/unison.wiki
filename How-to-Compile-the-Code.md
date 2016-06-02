@@ -1,7 +1,7 @@
-1 clone the code
-2 import the project into eclipse 
-3 right click on the project
-4 select run -> maven -> install
+1. Clone the code
+1. import the project into eclipse 
+1. right click on the project
+1. select run -> maven -> install
 
 Alternatively run maven on command line
 
