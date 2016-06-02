@@ -1,5 +1,4 @@
-1. Clone the code
-1. import the project into eclipse 
+1. [how to import the code]
 1. right click on the project
 1. select run -> maven -> install
 
