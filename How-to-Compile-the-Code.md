@@ -5,4 +5,4 @@
 
 Alternatively run maven on command line
 
-man clean install
+mvn clean install
