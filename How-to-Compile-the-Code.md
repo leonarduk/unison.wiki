@@ -1,11 +1,8 @@
-**After importing the project into Eclipse to Compile you need to:**
+1 clone the code
+2 import the project into eclipse 
+3 right click on the project
+4 select run -> maven -> install
 
-**1. Go to src/main/java**
+Alternatively run maven on command line
 
-**2. Select uk.co.sleonard.unison.gui.generated.**
-
-**3. Select the class named DownloadNewsPanel.**
-
-**4. Run.**
-
-![](https://raw.githubusercontent.com/leonarduk/unison/master/images/compile.jpg)
+man clean install
